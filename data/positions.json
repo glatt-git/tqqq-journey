@@ -219,6 +219,26 @@
       "breakeven": 49.15,
       "note": "Entry with TQQQ 41% off the 10/6 high. Opens Cohort G (Jan 2029 35/80).",
       "status": "open"
+    },
+    {
+      "id": "tqqq-2026-12-28-781b9b",
+      "entry_date": "2026-12-28",
+      "underlying": "TQQQ",
+      "strategy": "bull_call_spread",
+      "tqqq_at_entry": 53.03,
+      "vxn_at_entry": null,
+      "long_strike": 40.0,
+      "short_strike": 85.0,
+      "width": 45.0,
+      "expiry": "2029-01-19",
+      "contracts": 1,
+      "net_debit_per_share": 14.25,
+      "net_debit_per_contract": 1425.0,
+      "total_cost": 1425.0,
+      "max_profit": 3075.0,
+      "breakeven": 54.25,
+      "note": "Late December monthly add (12/10-15 window passed with no entry). Bought 40/85 rather than the formula 38/85; no logger warnings. Opens Cohort H (Jan 2029 40/85).",
+      "status": "open"
     }
   ]
 }
